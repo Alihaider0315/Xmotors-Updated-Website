@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X MOTORS - Home</title>
+    
+    <!-- jQuery (Load FIRST - required for Slick Slider) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Slick Slider CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"/>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+    <!-- Header with Black Bar -->
+   <header>
+        <nav>
+            <!-- Mobile Hamburger Menu -->
+            <button class="hamburger-menu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-left">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="current-stock.html">CURRENT STOCK</a></li>
+               
+                 <li class="dropdown">
+                    <a href="sell-car.html" class="dropdown-toggle">
+                        SELL YOUR CAR <i class="fas fa-chevron-down" style="font-size: 8px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Car-Review.html">CAR REVIEW</a></li>
+                        <li><a href="Trade-Ins.html">TRADE INS</a></li>
+                        <li><a href="Finance.html">FINANCE</a></li>
+                    </ul>
+                </li>
+            </ul>
+            
+            <img src="assets/img/header-logo.png" alt="X MOTORS Logo" class="logo-nav">
+            
+            <ul class="nav-right">
+                <li><a href="vehicle-detail.html">VEHICLE DETAIL</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        ABOUT US <i class="fas fa-chevron-down" style="font-size: 8px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="news-and-events.html">NEWS AND EVENTS</a></li>
+                        <li><a href="meet-the-team.html">OUR TEAM</a></li>
+                        <li><a href="why-choose.html">WHY CHOOSE</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact-us.html">CONTACT US</a></li>
+                <li><a href="#" class="search-icon"><i class="fas fa-search"></i></a></li>
+            </ul>
+            
+            <!-- Mobile Search Icon -->
+            <button class="mobile-search-icon" aria-label="Search">
+                <i class="fas fa-search"></i>
+            </button>
+        </nav>
+        
+        <!-- Mobile Sidebar Menu -->
+        <div class="sidebar-menu">
+            <div class="sidebar-header">
+                <img src="assets/img/header-logo.png" alt="X MOTORS Logo" class="sidebar-logo">
+                <button class="close-sidebar" aria-label="Close Menu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="current-stock.html">CURRENT STOCK</a></li>
+                  <li class="sidebar-dropdown">
+                    <a href="#" class="sidebar-dropdown-toggle">
+                        SELL YOUR CAR <i class="fas fa-chevron-down sidebar-chevron"></i>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="Car-Review.html">CAR REVIEW</a></li>
+                        <li><a href="Trade-Ins.html">TRADE INS</a></li>
+                        <li><a href="Finance.html">FINANCE</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="#">MEDIA</a></li>
+             
+                <li class="sidebar-dropdown">
+                    <a href="#" class="sidebar-dropdown-toggle">
+                        ABOUT US <i class="fas fa-chevron-down sidebar-chevron"></i>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="news-and-events.html">NEWS AND EVENTS</a></li>
+                        <li><a href="meet-the-team.html">OUR TEAM</a></li>
+                        <li><a href="why-choose.html">WHY CHOOSE</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact-us.html">CONTACT US</a></li>
+            </ul>
+        </div>
+        
+        <!-- Sidebar Overlay -->
+        <div class="sidebar-overlay"></div>
+    </header>
+    
+    <!-- Search Popup -->
+    <div class="search-popup">
+        <div class="search-popup-content">
+            <button class="close-search" aria-label="Close Search">
+                <i class="fas fa-times"></i>
+            </button>
+            <form class="search-form">
+                <input type="text" placeholder="Search for vehicles, models, brands..." class="search-input">
+                <button type="submit" class="search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    <!-- Search Popup End -->
+
+<!-- Header End -->
+    <!-- Search Popup End -->
+
+
+    <!-- Video Popup Modal -->
+    <!-- <div class="video-popup">
+        <div class="video-popup-content">
+            <button class="close-video" aria-label="Close Video">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-container">
+                <iframe id="video-player" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div> -->
+
+    <main>
+        <!-- Hero Section with Slider -->
+        <section class="hero hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide" style="background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600') no-repeat center center/cover;">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="hero-slide" style="background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600') no-repeat center center/cover;">
+                <div class="hero-overlay"></div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="hero-slide" style="background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1600') no-repeat center center/cover;">
+                <div class="hero-overlay"></div>
+            </div>
+        </section>
+        
+        <!-- Hero Content - Outside slider for permanent visibility -->
+        <div class="hero-content-wrapper">
+            <div class="hero-content">
+                <h3 class="hero-subtitle">The Finest Selection of</h3>
+                <h1 class="hero-title">SPEED, LUXURY & LIMITED EDITIONS</h1>
+            </div>
+            <div class="social-sidebar">
+                <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <section class="welcome-section">
+            <img class ="line" src="assets/img/line.jpg">
+            <h4>WELCOME TO</h4>
+            <img src="assets/img/About-us.png" alt="X MOTORS Logo" class="logo-large">
+            <p>We specialize in providing the finest selection of luxury, performance, and limited edition vehicles. Our commitment to excellence ensures that every client finds their perfect automotive masterpiece. Experience unparalleled service and discover why we're the premier destination for discerning automotive enthusiasts.</p>
+        </section>
+
+        <section class="about-section">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=800" alt="Luxury Car">
+            </div>
+            <div class="about-content">
+                <h2>ABOUT US</h2>
+                <p>With decades of experience in the luxury automotive industry, we have established ourselves as the premier destination for exclusive vehicles. Our passion for excellence drives everything we do, from sourcing the finest automobiles to providing unmatched customer service.</p>
+                <p>Every vehicle in our collection is carefully selected and meticulously inspected to ensure it meets our exacting standards. We pride ourselves on transparency, integrity, and building lasting relationships with our clients.</p>
+                <p>With decades of experience in the luxury automotive industry, we have established ourselves as the premier destination for exclusive vehicles. Our passion for excellence drives everything we do, from sourcing the finest automobiles to providing unmatched customer service.</p>
+                <p>Every vehicle in our collection is carefully selected and meticulously inspected to ensure it meets our exacting standards. We pride ourselves on transparency, integrity, and building lasting relationships with our clients.</p>
+                <p>With decades of experience in the luxury automotive industry, we have established ourselves as the premier destination for exclusive vehicles. Our passion for excellence drives everything we do, from sourcing the finest automobiles to providing unmatched customer service.</p>
+                <p>Every vehicle in our collection is carefully selected and meticulously inspected to ensure it meets our exacting standards. We pride ourselves on transparency, integrity, and building lasting relationships with our clients.</p>
+                
+                <div class="stats-box">
+                    <div class="stat-item">
+                        <h3>280</h3>
+                        <p>VEHICLES SOLD</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>150</h3>
+                        <p>HAPPY CLIENTS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LATEST ARRIVALS SECTION WITH SLICK SLIDER -->
+        <div class="page-wrapper">
+            <div class="background-texture"></div>
+            
+            <h2 class="section-title latest-arrivals-title">LATEST ARRIVALS</h2>
+            
+            <div class="carousel-section">
+                <div class="arrivals-carousel">
+                    <!-- Card 1 -->
+                    <div class="arrival-card">
+                        <img src="https://images.unsplash.com/photo-1563720360172-67b8f3dce741?w=800" alt="Luxury Range Rover">
+                        <div class="card-content">
+                            <div class="card-title">LAND ROVER RANGE ROVER<br>D350 AUTOBIOGRAPHY LWB</div>
+                            <div class="card-price">$117,950</div>
+                            <a href="#" class="view-btn">VIEW VEHICLE</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="arrival-card">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800" alt="Luxury Sports Car">
+                        <div class="card-content">
+                            <div class="card-title">MERCEDES-BENZ AMG GT<br>COUPE PERFORMANCE</div>
+                            <div class="card-price">$89,950</div>
+                            <a href="#" class="view-btn">VIEW VEHICLE</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="arrival-card">
+                        <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800" alt="BMW Luxury Sedan">
+                        <div class="card-content">
+                            <div class="card-title">BMW M5 COMPETITION<br>LUXURY SEDAN</div>
+                            <div class="card-price">$103,500</div>
+                            <a href="#" class="view-btn">VIEW VEHICLE</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="arrival-card">
+                        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800" alt="Porsche Sports Car">
+                        <div class="card-content">
+                            <div class="card-title">PORSCHE 911 TURBO S<br>CABRIOLET</div>
+                            <div class="card-price">$207,000</div>
+                            <a href="#" class="view-btn">VIEW VEHICLE</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="arrival-card">
+                        <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=800" alt="Audi Sports Car">
+                        <div class="card-content">
+                            <div class="card-title">AUDI R8 V10 PLUS<br>PERFORMANCE COUPE</div>
+                            <div class="card-price">$169,900</div>
+                            <a href="#" class="view-btn">VIEW VEHICLE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FEATURED VIDEOS SECTION WITH SLICK SLIDER -->
+            <h2 class="section-title featured-videos-title">FEATURED VIDEOS</h2>
+
+            <div class="carousel-section">
+                <div class="videos-carousel">
+                    <!-- Video 1 -->
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800" alt="Luxury car video thumbnail">
+                        <div class="play-overlay"><i class="fas fa-play play-btn"></i></div>
+                    </div>
+
+                    <!-- Video 2 -->
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Sports car video thumbnail">
+                        <div class="play-overlay"><i class="fas fa-play play-btn"></i></div>
+                    </div>
+
+                    <!-- Video 3 -->
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800" alt="Exotic car video thumbnail">
+                        <div class="play-overlay"><i class="fas fa-play play-btn"></i></div>
+                    </div>
+
+                    <!-- Video 4 -->
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1619405399517-d7fce0f13302?w=800" alt="Luxury SUV video thumbnail">
+                        <div class="play-overlay"><i class="fas fa-play play-btn"></i></div>
+                    </div>
+
+                    <!-- Video 5 -->
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800" alt="Performance car video thumbnail">
+                        <div class="play-overlay"><i class="fas fa-play play-btn"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="services-section">
+            <h2 class="section-title">SERVICES</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600" alt="Current Stock">
+                    <h3>CURRENT STOCK</h3>
+                    <a href="#" class="btn-discover">DISCOVER <i class="fas fa-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600" alt="Sell Your Car">
+                    <h3>SELL YOUR CAR</h3>
+                    <a href="#" class="btn-discover">DISCOVER <i class="fas fa-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Finance">
+                    <h3>FINANCE</h3>
+                    <a href="#" class="btn-discover">DISCOVER <i class="fas fa-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600" alt="Auction">
+                    <h3>AUCTION</h3>
+                    <a href="#" class="btn-discover">DISCOVER <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="news-section">
+            <div class="news-image">
+                <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800" alt="Latest automotive news">
+                <div class="overlay-text">Exclusive: New Collection Launch Event</div>
+            </div>
+            <div class="news-content">
+                <h2>NEWS / EVENTS</h2>
+                <p>Stay updated with the latest news from the world of luxury automobiles. From exclusive unveilings to industry insights, we keep you informed about everything that matters in the premium automotive sector.</p>
+                <p>Join us at our upcoming events where you can experience firsthand the finest vehicles, meet industry experts, and connect with fellow automotive enthusiasts who share your passion for excellence.</p>
+                <a href="#" class="btn-black">EXPLORE MORE <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </section>
+
+        <section class="testimonials-section">
+            <div class="testimonials-left">
+                <h2>WHAT OUR CUSTOMERS SAY</h2>
+                <p>Our clients' satisfaction is our greatest achievement. Read what they have to say about their experience with X Motors and discover why discerning buyers choose us for their luxury automotive needs.</p>
+                <a href="#" class="btn-black">VIEW MORE <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="testimonials-right">
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=44" alt="Jane S">
+                    <div class="testimonial-info">
+                        <h4>Jane Sullivan</h4>
+                        <p>Outstanding service and an incredible selection of vehicles. The team at X Motors made the entire process seamless and enjoyable. Highly recommended!</p>
+                    </div>
+                    <i class="fas fa-quote-right quote-icon"></i>
+                </div>
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=32" alt="Michael Jeff">
+                    <div class="testimonial-info">
+                        <h4>Michael Jefferson</h4>
+                        <p>Professional, knowledgeable, and dedicated to finding exactly what I was looking for. My experience with X Motors exceeded all expectations.</p>
+                    </div>
+                    <i class="fas fa-quote-right quote-icon"></i>
+                </div>
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=68" alt="Susan Peter">
+                    <div class="testimonial-info">
+                        <h4>Susan Peterson</h4>
+                        <p>From browsing to purchase, every step was handled with care and expertise. The quality of vehicles and service is truly unmatched.</p>
+                    </div>
+                    <i class="fas fa-quote-right quote-icon"></i>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="assets/img/white-logo.png" alt="X MOTORS Logo" class="footer-logo">
+        <div class="footer-nav">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT US</a>
+            <a href="#">SERVICES</a>
+            <a href="#">GALLERY</a>
+            <a href="#">HOW IT WORKS</a>
+        </div>
+        <p class="footer-tagline">In A Free Hour, When Our Power Of Choice Is Untrammelled And When Nothing Prevents Our Being Able To Do What We Like Best, Every Pleasure Is To Be Welcomed And Every Pain Avoided.</p>
+        
+        <div class="newsletter-box">
+            <div>
+                <h3>SIGN UP TO OUR<br>MAILING LIST</h3>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="your email here" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <div class="copyright">
+            &copy; Copyright 2024 - 2025 &nbsp; | &nbsp; X Motors All Rights Reserved
+        </div>
+    </footer>
+
+    <!-- Slick Slider JS -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/script.js"></script>
+
+    <script>
+        $(document).ready(function() {
+    // Hero Slider - Initialize after page load
+    setTimeout(function() {
+        // Slide content data
+        const slideContent = [
+            {
+                subtitle: "The Finest Selection of",
+                title: "SPEED, LUXURY & LIMITED EDITIONS"
+            },
+            {
+                subtitle: "Experience Excellence in",
+                title: "PERFORMANCE & STYLE"
+            },
+            {
+                subtitle: "Discover Your Dream",
+                title: "EXOTIC AUTOMOBILES"
+            }
+        ];
+        
+        // Initialize slider
+        $('.hero-slider').slick({
+            dots: true,
+            infinite: true,
+            speed: 1000,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 5000,
+            fade: true,
+            cssEase: 'ease-in-out',
+            arrows: false,
+            pauseOnHover: false,
+            adaptiveHeight: false
+        });
+        
+        // Update content on slide change
+        $('.hero-slider').on('beforeChange', function(event, slick, currentSlide, nextSlide) {
+            $('.hero-subtitle').fadeOut(300, function() {
+                $(this).text(slideContent[nextSlide].subtitle).fadeIn(300);
+            });
+            $('.hero-title').fadeOut(300, function() {
+                $(this).text(slideContent[nextSlide].title).fadeIn(300);
+            });
+        });
+    }, 100);
+
+    // Latest Arrivals Carousel
+    $('.arrivals-carousel').slick({
+        dots: false,
+        infinite: true,
+        speed: 600,
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 3500,
+        arrows: true,
+        prevArrow: '<span class="slick-prev"><img src="assets/img/left-arrow.png"></span>',
+        nextArrow: '<span class="slick-next"><img src="assets/img/right-arrow.png"></span>',
+        responsive: [
+            {
+                breakpoint: 1200,
+                settings: {
+                    slidesToShow: 2,
+                    slidesToScroll: 1
+                }
+            },
+            {
+                breakpoint: 768,
+                settings: {
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    centerMode: true,
+                    centerPadding: '40px'
+                }
+            }
+        ]
+    });
+
+    // Featured Videos Carousel
+    $('.videos-carousel').slick({
+        dots: false,
+        infinite: true,
+        speed: 600,
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        centerMode: true,
+        centerPadding: '60px',
+        autoplay: true,
+        autoplaySpeed: 4000,
+        arrows: true,
+        prevArrow: '<span class="slick-prev"><img src="assets/img/left-arrow.png"></span>',
+        nextArrow: '<span class="slick-next"><img src="assets/img/right-arrow.png"></span>',
+        responsive: [
+            {
+                breakpoint: 1200,
+                settings: {
+                    slidesToShow: 2,
+                    slidesToScroll: 1,
+                    centerMode: false
+                }
+            },
+            {
+                breakpoint: 768,
+                settings: {
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    centerMode: true,
+                    centerPadding: '40px'
+                }
+            }
+        ]
+    });
+
+    // Counter Animation for Stats
+    function animateCounter(element, target, duration = 2000) {
+        let start = 0;
+        const increment = target / (duration / 16);
+        const timer = setInterval(() => {
+            start += increment;
+            if (start >= target) {
+                element.textContent = target + ' +';
+                clearInterval(timer);
+            } else {
+                element.textContent = Math.floor(start) + ' +';
+            }
+        }, 16);
+    }
+
+    // Trigger counter animation when stats section is visible
+    let countersAnimated = false;
+    
+    function checkCounters() {
+        if (countersAnimated) return;
+        
+        const statsBox = $('.stats-box');
+        if (statsBox.length) {
+            const statsPosition = statsBox.offset().top;
+            const scrollPosition = $(window).scrollTop() + $(window).height();
+            
+            if (scrollPosition > statsPosition + 100) {
+                countersAnimated = true;
+                
+                // Animate each counter
+                $('.stat-item h3').each(function() {
+                    const text = $(this).text().trim();
+                    const number = parseInt(text.replace(/\D/g, ''));
+                    if (!isNaN(number)) {
+                        animateCounter(this, number);
+                    }
+                });
+            }
+        }
+    }
+
+    // Check on scroll
+    $(window).on('scroll', checkCounters);
+    
+    // Check on page load
+    setTimeout(checkCounters, 100);
+
+    // Smooth Scroll for Navigation Links
+    $('a[href^="#"]').on('click', function(e) {
+        const target = $(this).attr('href');
+        if (target !== '#' && $(target).length) {
+            e.preventDefault();
+            $('html, body').animate({
+                scrollTop: $(target).offset().top - 80
+            }, 900, 'swing');
+        }
+    });
+
+    // Newsletter Form Submission
+    $('.newsletter-form').on('submit', function(e) {
+        e.preventDefault();
+        const email = $(this).find('input[type="email"]').val();
+        if (email) {
+            alert('Thank you for subscribing! We\'ll keep you updated.');
+            $(this).find('input[type="email"]').val('');
+        }
+    });
+
+    // Fade-in animation on scroll
+    function fadeInOnScroll() {
+        $('.service-card, .testimonial-card, .about-section, .news-section').each(function() {
+            const elementTop = $(this).offset().top;
+            const scrollTop = $(window).scrollTop();
+            const windowHeight = $(window).height();
+            
+            if (scrollTop > elementTop - windowHeight + 150) {
+                $(this).css({
+                    'opacity': '1',
+                    'transform': 'translateY(0)'
+                });
+            }
+        });
+    }
+
+    // Initialize fade-in elements
+    $('.service-card, .testimonial-card, .about-section, .news-section').css({
+        'opacity': '0',
+        'transform': 'translateY(30px)',
+        'transition': 'all 0.8s ease-out'
+    });
+
+    $(window).on('scroll', fadeInOnScroll);
+    fadeInOnScroll();
+
+    // Mobile menu toggle (placeholder for future implementation)
+    $('.mobile-menu-toggle').on('click', function() {
+        $('.nav-left, .nav-right').toggleClass('active');
+    });
+    
+    // Hamburger Menu Toggle
+    $('.hamburger-menu').on('click', function() {
+        $(this).toggleClass('active');
+        $('.sidebar-menu').toggleClass('active');
+        $('.sidebar-overlay').toggleClass('active');
+        $('body').toggleClass('no-scroll');
+    });
+    
+    // Close Sidebar
+    $('.close-sidebar, .sidebar-overlay').on('click', function() {
+        $('.hamburger-menu').removeClass('active');
+        $('.sidebar-menu').removeClass('active');
+        $('.sidebar-overlay').removeClass('active');
+        $('body').removeClass('no-scroll');
+    });
+    
+    // Close sidebar when clicking a link
+    $('.sidebar-nav a').on('click', function() {
+        $('.hamburger-menu').removeClass('active');
+        $('.sidebar-menu').removeClass('active');
+        $('.sidebar-overlay').removeClass('active');
+        $('body').removeClass('no-scroll');
+    });
+    
+    // Search Popup Toggle
+    $('.search-icon, .mobile-search-icon').on('click', function(e) {
+        e.preventDefault();
+        $('.search-popup').addClass('active');
+        $('body').addClass('no-scroll');
+        setTimeout(function() {
+            $('.search-input').focus();
+        }, 300);
+    });
+    
+    // Close Search Popup
+    $('.close-search').on('click', function() {
+        $('.search-popup').removeClass('active');
+        $('body').removeClass('no-scroll');
+    });
+    
+    // Close search on overlay click
+    $('.search-popup').on('click', function(e) {
+        if ($(e.target).hasClass('search-popup')) {
+            $('.search-popup').removeClass('active');
+            $('body').removeClass('no-scroll');
+        }
+    });
+    
+    // Search Form Submission
+    $('.search-form').on('submit', function(e) {
+        e.preventDefault();
+        const searchQuery = $('.search-input').val();
+        if (searchQuery) {
+            alert('Searching for: ' + searchQuery);
+            // Add your search logic here
+            $('.search-popup').removeClass('active');
+            $('body').removeClass('no-scroll');
+        }
+    });
+    
+    // Video Popup
+    $('.play-overlay').on('click', function() {
+        // Sample YouTube video URL - replace with actual video IDs
+        const videoUrl = 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1';
+        $('#video-player').attr('src', videoUrl);
+        $('.video-popup').addClass('active');
+        $('body').addClass('no-scroll');
+    });
+    
+    // Close Video Popup
+    $('.close-video').on('click', function() {
+        $('.video-popup').removeClass('active');
+        $('#video-player').attr('src', '');
+        $('body').removeClass('no-scroll');
+    });
+    
+    // Close video on overlay click
+    $('.video-popup').on('click', function(e) {
+        if ($(e.target).hasClass('video-popup')) {
+            $('.video-popup').removeClass('active');
+            $('#video-player').attr('src', '');
+            $('body').removeClass('no-scroll');
+        }
+    });
+    
+    // Prevent body scroll when modals are open
+    $(document).on('keydown', function(e) {
+        // Close modals on ESC key
+        if (e.key === 'Escape') {
+            if ($('.search-popup').hasClass('active')) {
+                $('.search-popup').removeClass('active');
+                $('body').removeClass('no-scroll');
+            }
+            if ($('.video-popup').hasClass('active')) {
+                $('.video-popup').removeClass('active');
+                $('#video-player').attr('src', '');
+                $('body').removeClass('no-scroll');
+            }
+            if ($('.sidebar-menu').hasClass('active')) {
+                $('.hamburger-menu').removeClass('active');
+                $('.sidebar-menu').removeClass('active');
+                $('.sidebar-overlay').removeClass('active');
+                $('body').removeClass('no-scroll');
+            }
+        }
+    });
+
+    // Prevent slider content shift
+    $('.slick-slider').on('beforeChange', function(event, slick, currentSlide, nextSlide) {
+        // Ensure smooth transitions
+    });
+
+    // Ensure Font Awesome icons are loaded
+    if (typeof FontAwesome !== 'undefined') {
+        console.log('Font Awesome loaded successfully');
+    }
+});
+    </script>
+
+</body>
+</html>

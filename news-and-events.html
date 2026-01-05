@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X MOTORS - Home</title>
+    
+    <!-- jQuery (Load FIRST - required for Slick Slider) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Slick Slider CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"/>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+      <!-- Header with Black Bar -->
+   <header>
+        <nav>
+            <!-- Mobile Hamburger Menu -->
+            <button class="hamburger-menu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-left">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="current-stock.html">CURRENT STOCK</a></li>
+               
+                 <li class="dropdown">
+                    <a href="sell-car.html" class="dropdown-toggle">
+                        SELL YOUR CAR <i class="fas fa-chevron-down" style="font-size: 8px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Car-Review.html">CAR REVIEW</a></li>
+                        <li><a href="Trade-Ins.html">TRADE INS</a></li>
+                        <li><a href="Finance.html">FINANCE</a></li>
+                    </ul>
+                </li>
+            </ul>
+            
+            <img src="assets/img/header-logo.png" alt="X MOTORS Logo" class="logo-nav">
+            
+            <ul class="nav-right">
+                <li><a href="vehicle-detail.html">VEHICLE DETAIL</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        ABOUT US <i class="fas fa-chevron-down" style="font-size: 8px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="news-and-events.html">NEWS AND EVENTS</a></li>
+                        <li><a href="meet-the-team.html">OUR TEAM</a></li>
+                        <li><a href="why-choose.html">WHY CHOOSE</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact-us.html">CONTACT US</a></li>
+                <li><a href="#" class="search-icon"><i class="fas fa-search"></i></a></li>
+            </ul>
+            
+            <!-- Mobile Search Icon -->
+            <button class="mobile-search-icon" aria-label="Search">
+                <i class="fas fa-search"></i>
+            </button>
+        </nav>
+        
+        <!-- Mobile Sidebar Menu -->
+        <div class="sidebar-menu">
+            <div class="sidebar-header">
+                <img src="assets/img/header-logo.png" alt="X MOTORS Logo" class="sidebar-logo">
+                <button class="close-sidebar" aria-label="Close Menu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="current-stock.html">CURRENT STOCK</a></li>
+                  <li class="sidebar-dropdown">
+                    <a href="#" class="sidebar-dropdown-toggle">
+                        SELL YOUR CAR <i class="fas fa-chevron-down sidebar-chevron"></i>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="Car-Review.html">CAR REVIEW</a></li>
+                        <li><a href="Trade-Ins.html">TRADE INS</a></li>
+                        <li><a href="Finance.html">FINANCE</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="#">MEDIA</a></li>
+             
+                <li class="sidebar-dropdown">
+                    <a href="#" class="sidebar-dropdown-toggle">
+                        ABOUT US <i class="fas fa-chevron-down sidebar-chevron"></i>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="news-and-events.html">NEWS AND EVENTS</a></li>
+                        <li><a href="meet-the-team.html">OUR TEAM</a></li>
+                        <li><a href="why-choose.html">WHY CHOOSE</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact-us.html">CONTACT US</a></li>
+            </ul>
+        </div>
+        
+        <!-- Sidebar Overlay -->
+        <div class="sidebar-overlay"></div>
+    </header>
+    
+    <!-- Search Popup -->
+    <div class="search-popup">
+        <div class="search-popup-content">
+            <button class="close-search" aria-label="Close Search">
+                <i class="fas fa-times"></i>
+            </button>
+            <form class="search-form">
+                <input type="text" placeholder="Search for vehicles, models, brands..." class="search-input">
+                <button type="submit" class="search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    <!-- Search Popup End -->
+
+<!-- Header End -->
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main>
+        <!-- Hero Section -->
+        <section class="news-why-choose-hero-section">
+            <img src="assets/img/home-hero.jpg" alt="Luxury sports car against sunset cityscape" class="news-why-choose-hero-image">
+        </section>
+
+        <!-- Why Choose Section -->
+        <section class="news-why-choose-section">
+            <div class="news-why-choose-container">
+                <h2 class="news-why-choose-section-title">NEWS & EVENTS</h2>
+                <p class="news-why-choose-section-description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean vel massa sit amet mauris viverra aliquam. Morbi id felis dolor. Sed malesuada luctus mollis. Aenean a lectus ante.
+                </p>
+            </div>
+        </section>
+
+        <!-- Events Carousel -->
+        <div class="news-events-container">
+            <h1 class="news-events-heading">Latest Events</h1>
+            <div class="news-events-carousel-wrapper">
+                <!-- Left Navigation Button -->
+                <button class="news-events-nav-button" id="news-events-prevBtn" aria-label="Previous event">
+                    <span>&#10094;</span>
+                </button>
+
+                <!-- Events Grid -->
+                <div class="news-events-grid" id="news-events-grid">
+                    <!-- Event cards will be inserted here by JavaScript -->
+                </div>
+
+                <!-- Right Navigation Button -->
+                <button class="news-events-nav-button" id="news-events-nextBtn" aria-label="Next event">
+                    <span>&#10095;</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- News & Articles Section -->
+        <section id="news-events-articles-header">
+            <h1 id="news-events-articles-title">NEWS & ARTICLES</h1>
+        </section>
+
+        <div id="news-events-articles-main">
+            <!-- Sidebar -->
+            <aside id="news-events-articles-sidebar">
+                <div class="news-events-articles-sidebar-content">
+                    <h2 id="news-events-articles-sidebar-title">CATEGORIES</h2>
+                    <nav id="news-events-articles-nav">
+                        <a href="#" class="news-events-articles-nav-link">Alfa Romeo</a>
+                        <a href="#" class="news-events-articles-nav-link">Awards</a>
+                        <a href="#" class="news-events-articles-nav-link">Buying Guides & Insights</a>
+                        <a href="#" class="news-events-articles-nav-link">Driving Experience</a>
+                        <a href="#" class="news-events-articles-nav-link">Events</a>
+                        <a href="#" class="news-events-articles-nav-link">Featured</a>
+                        <a href="#" class="news-events-articles-nav-link">Ferrari</a>
+                        <a href="#" class="news-events-articles-nav-link">Industry News</a>
+                        <a href="#" class="news-events-articles-nav-link">Lamborghini</a>
+                        <a href="#" class="news-events-articles-nav-link">Lifestyle</a>
+                        <a href="#" class="news-events-articles-nav-link">Maintenance & Servicing</a>
+                        <a href="#" class="news-events-articles-nav-link">Market Watch</a>
+                        <a href="#" class="news-events-articles-nav-link">Romans Lists</a>
+                        <a href="#" class="news-events-articles-nav-link">Romans News</a>
+                        <a href="#" class="news-events-articles-nav-link">Supercar Finance</a>
+                    </nav>
+                </div>
+            </aside>
+
+            <!-- Articles Grid -->
+            <div id="news-events-articles-container">
+                <div id="news-events-articles-grid">
+                    <!-- Article 1 -->
+                    <article class="news-events-articles-article">
+                        <h3 class="news-events-articles-article-title">The 10 Best Winter Supercars to Drive in Cold Weather</h3>
+                        <div class="news-events-articles-image-container">
+                            <img src="assets/img/home-hero.jpg" alt="Supercars event" class="news-events-articles-image">
+                        </div>
+                        <p class="news-events-articles-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.</p>
+                        <a href="#" class="news-events-articles-button">
+                            VIEW ARTICLE
+                            <span class="news-events-articles-chevron">›</span>
+                        </a>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article class="news-events-articles-article">
+                        <h3 class="news-events-articles-article-title">The 10 Best Winter Supercars to Drive in Cold Weather</h3>
+                        <div class="news-events-articles-image-container">
+                            <img src="assets/img/home-hero.jpg" alt="Supercars event" class="news-events-articles-image">
+                        </div>
+                        <p class="news-events-articles-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.</p>
+                        <a href="#" class="news-events-articles-button">
+                            VIEW ARTICLE
+                            <span class="news-events-articles-chevron">›</span>
+                        </a>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article class="news-events-articles-article">
+                        <h3 class="news-events-articles-article-title">The 10 Best Winter Supercars to Drive in Cold Weather</h3>
+                        <div class="news-events-articles-image-container">
+                            <img src="assets/img/home-hero.jpg" alt="Supercars event" class="news-events-articles-image">
+                        </div>
+                        <p class="news-events-articles-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.</p>
+                        <a href="#" class="news-events-articles-button">
+                            VIEW ARTICLE
+                            <span class="news-events-articles-chevron">›</span>
+                        </a>
+                    </article>
+
+                    <!-- Article 4 -->
+                    <article class="news-events-articles-article">
+                        <h3 class="news-events-articles-article-title">The 10 Best Winter Supercars to Drive in Cold Weather</h3>
+                        <div class="news-events-articles-image-container">
+                            <img src="assets/img/home-hero.jpg" alt="Supercars event" class="news-events-articles-image">
+                        </div>
+                        <p class="news-events-articles-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.</p>
+                        <a href="#" class="news-events-articles-button">
+                            VIEW ARTICLE
+                            <span class="news-events-articles-chevron">›</span>
+                        </a>
+                    </article>
+
+                    <!-- Article 5 -->
+                    <article class="news-events-articles-article">
+                        <h3 class="news-events-articles-article-title">The 10 Best Winter Supercars to Drive in Cold Weather</h3>
+                        <div class="news-events-articles-image-container">
+                            <img src="assets/img/home-hero.jpg" alt="Supercars event" class="news-events-articles-image">
+                        </div>
+                        <p class="news-events-articles-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.</p>
+                        <a href="#" class="news-events-articles-button">
+                            VIEW ARTICLE
+                            <span class="news-events-articles-chevron">›</span>
+                        </a>
+                    </article>
+
+                    <!-- Article 6 -->
+                    <article class="news-events-articles-article">
+                        <h3 class="news-events-articles-article-title">The 10 Best Winter Supercars to Drive in Cold Weather</h3>
+                        <div class="news-events-articles-image-container">
+                            <img src="assets/img/home-hero.jpg" alt="Supercars event" class="news-events-articles-image">
+                        </div>
+                        <p class="news-events-articles-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.</p>
+                        <a href="#" class="news-events-articles-button">
+                            VIEW ARTICLE
+                            <span class="news-events-articles-chevron">›</span>
+                        </a>
+                    </article>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination-container">
+                    <button class="pagination-btn active" data-page="1">1</button>
+                    <button class="pagination-btn" data-page="2">2</button>
+                    <button class="pagination-btn" data-page="3">3</button>
+                    <button class="pagination-btn" id="prev-btn">&lt; Previous</button>
+                    <button class="pagination-btn" id="next-btn">Next &gt;</button>
+                    <button class="pagination-btn" id="last-btn">Last &gt;&gt;</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- ==================== MAIN CONTENT END ==================== -->
+
+    <footer>
+        <img src="assets/img/white-logo.png" alt="X MOTORS Logo" class="footer-logo">
+        <div class="footer-nav">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT US</a>
+            <a href="#">SERVICES</a>
+            <a href="#">GALLERY</a>
+            <a href="#">HOW IT WORKS</a>
+        </div>
+        <p class="footer-tagline">In A Free Hour, When Our Power Of Choice Is Untrammelled And When Nothing Prevents Our Being Able To Do What We Like Best, Every Pleasure Is To Be Welcomed And Every Pain Avoided.</p>
+        
+        <div class="newsletter-box">
+            <div>
+                <h3>SIGN UP TO OUR<br>MAILING LIST</h3>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="your email here" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <div class="copyright">
+            &copy; Copyright 2024 - 2025 &nbsp; | &nbsp; X Motors All Rights Reserved
+        </div>
+    </footer>
+
+    <!-- Slick Slider JS -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/script.js"></script>
+
+    <script>
+        // ==================== GLOBAL VARIABLES ====================
+// DOM Elements
+const searchBtn = document.getElementById("searchBtn");
+const searchModal = document.getElementById("searchModal");
+const closeSearchBtn = document.getElementById("closeSearchBtn");
+const searchInput = document.getElementById("searchInput");
+const searchResults = document.getElementById("searchResults");
+const aboutBtn = document.getElementById("aboutBtn");
+const dropdownMenu = document.getElementById("dropdownMenu");
+
+// Mobile Menu Elements
+const hamburgerMenu = document.getElementById("hamburgerMenu");
+const mobileMenu = document.getElementById("mobileMenu");
+const mobileMenuOverlay = document.getElementById("mobileMenuOverlay");
+const mobileMenuClose = document.getElementById("mobileMenuClose");
+const mobileAboutBtn = document.getElementById("mobileAboutBtn");
+const mobileDropdownMenu = document.getElementById("mobileDropdownMenu");
+
+// News Events Elements
+const newsEventsGrid = document.getElementById('news-events-grid');
+const newsEventsPrevBtn = document.getElementById('news-events-prevBtn');
+const newsEventsNextBtn = document.getElementById('news-events-nextBtn');
+
+// ==================== NEWS EVENTS CAROUSEL ====================
+// Event data
+const newsEvents = [
+  {
+    id: 1,
+    title: "X MOTORS X CAFFEINE & MACHINE (SEASON CLOSER)",
+    date: "7th September 2025",
+    location: "Caffeine & Machine",
+    venue: "The Hut",
+    image: "assets/img/meet-the-team.jpg"
+  },
+  {
+    id: 2,
+    title: "X MOTORS X CAFFEINE & MACHINE (SEASON CLOSER)",
+    date: "7th September 2025",
+    location: "Caffeine & Machine",
+    venue: "The Hut",
+    image: "assets/img/home-hero.jpg"
+  },
+  {
+    id: 3,
+    title: "X MOTORS X CAFFEINE & MACHINE (SEASON CLOSER)",
+    date: "7th September 2025",
+    location: "Caffeine & Machine",
+    venue: "The Hut",
+    image: "assets/img/meet-the-team.jpg"
+  }
+];
+
+let newsEventsCurrentIndex = 0;
+
+// Render events
+function renderNewsEvents() {
+  if (!newsEventsGrid) return;
+  
+  newsEventsGrid.innerHTML = '';
+  
+  for (let i = 0; i < 3; i++) {
+    const index = (newsEventsCurrentIndex + i) % newsEvents.length;
+    const event = newsEvents[index];
+
+    const eventCard = document.createElement('div');
+    eventCard.className = 'news-events-event-card';
+    eventCard.innerHTML = `
+      <h2 class="news-events-event-title">${event.title}</h2>
+      <img src="${event.image}" alt="${event.title}" class="news-events-event-image">
+      <div class="news-events-event-details">
+        <div class="news-events-detail-row">
+          <span class="news-events-detail-label">Date:</span>
+          <div class="news-events-detail-content">
+            <span class="news-events-detail-value">${event.date}</span>
+          </div>
+        </div>
+        <div class="news-events-detail-row">
+          <span class="news-events-detail-label">Location:</span>
+          <div class="news-events-detail-content">
+            <span class="news-events-detail-value">${event.location}</span>
+            <span class="news-events-detail-value">${event.venue}</span>
+          </div>
+        </div>
+      </div>
+    `;
+
+    newsEventsGrid.appendChild(eventCard);
+  }
+}
+
+// Navigation handlers
+if (newsEventsPrevBtn) {
+  newsEventsPrevBtn.addEventListener('click', () => {
+    newsEventsCurrentIndex = newsEventsCurrentIndex === 0 ? newsEvents.length - 1 : newsEventsCurrentIndex - 1;
+    renderNewsEvents();
+  });
+}
+
+if (newsEventsNextBtn) {
+  newsEventsNextBtn.addEventListener('click', () => {
+    newsEventsCurrentIndex = newsEventsCurrentIndex === newsEvents.length - 1 ? 0 : newsEventsCurrentIndex + 1;
+    renderNewsEvents();
+  });
+}
+
+// ==================== MOBILE MENU FUNCTIONALITY ====================
+function toggleMobileMenu() {
+  hamburgerMenu.classList.toggle("active");
+  mobileMenu.classList.toggle("active");
+  mobileMenuOverlay.classList.toggle("active");
+  
+  // Prevent body scroll when menu is open
+  document.body.style.overflow = mobileMenu.classList.contains("active") ? "hidden" : "";
+  
+  // Update aria-expanded attribute
+  const isExpanded = hamburgerMenu.getAttribute("aria-expanded") === "true";
+  hamburgerMenu.setAttribute("aria-expanded", !isExpanded);
+}
+
+function closeMobileMenu() {
+  hamburgerMenu.classList.remove("active");
+  mobileMenu.classList.remove("active");
+  mobileMenuOverlay.classList.remove("active");
+  document.body.style.overflow = "";
+  hamburgerMenu.setAttribute("aria-expanded", "false");
+  
+  // Close mobile dropdown if open
+  if (mobileAboutBtn && mobileDropdownMenu) {
+    mobileAboutBtn.setAttribute("aria-expanded", "false");
+    mobileDropdownMenu.classList.remove("show");
+  }
+}
+
+// ==================== SEARCH FUNCTIONALITY ====================
+// Open search modal
+if (searchBtn && searchModal) {
+  searchBtn.addEventListener("click", () => {
+    searchModal.classList.add("show");
+    if (searchInput) searchInput.focus();
+  });
+}
+
+// Close search modal
+function closeModal() {
+  if (searchModal) searchModal.classList.remove("show");
+  if (searchInput) searchInput.value = "";
+  if (searchResults) searchResults.innerHTML = '<p class="search-hint"><i class="fas fa-search"></i> Enter search terms to find vehicles</p>';
+}
+
+if (closeSearchBtn) {
+  closeSearchBtn.addEventListener("click", closeModal);
+}
+
+// Close modal when clicking outside
+if (searchModal) {
+  searchModal.addEventListener("click", (e) => {
+    if (e.target === searchModal) {
+      closeModal();
+    }
+  });
+}
+
+// Close modal with Escape key
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && searchModal && searchModal.classList.contains("show")) {
+    closeModal();
+  }
+});
+
+// Search functionality with enhanced results
+if (searchInput && searchResults) {
+  searchInput.addEventListener("input", (e) => {
+    const query = e.target.value.toLowerCase().trim();
+
+    if (!query) {
+      searchResults.innerHTML = '<p class="search-hint"><i class="fas fa-search"></i> Enter search terms to find vehicles</p>';
+      return;
+    }
+
+    // Enhanced mock search results
+    const mockCars = [
+      { id: 1, title: "Ferrari F8 Tributo", badge: "Limited", desc: "V12 Engine, 710 HP, Limited Edition", icon: "fas fa-bolt", type: "Sports" },
+      { id: 2, title: "Lamborghini Huracán", badge: "New", desc: "Twin-turbo V10, 640 HP, Luxury Sports Car", icon: "fas fa-car", type: "Sports" },
+      { id: 3, title: "Porsche 911 Turbo S", badge: "Premium", desc: "3.8L Twin-turbo, 650 HP, German Engineering", icon: "fas fa-cogs", type: "Luxury" },
+      { id: 4, title: "McLaren 720S", badge: "Limited", desc: "Twin-turbo V8, 710 HP, British Supercar", icon: "fas fa-star", type: "Sports" },
+      { id: 5, title: "Bugatti Chiron", badge: "Hyper", desc: "8.0L Quad-turbo W16, 1500 HP, Hypercar", icon: "fas fa-rocket", type: "Limited" },
+      { id: 6, title: "Rolls-Royce Ghost", badge: "Luxury", desc: "V12, 563 HP, Ultimate Luxury Sedan", icon: "fas fa-crown", type: "Luxury" }
+    ];
+
+    const filtered = mockCars.filter(
+      (car) => car.title.toLowerCase().includes(query) || 
+              car.desc.toLowerCase().includes(query) ||
+              car.type.toLowerCase().includes(query)
+    );
+
+    if (filtered.length === 0) {
+      searchResults.innerHTML = '<p class="search-hint"><i class="fas fa-times-circle"></i> No vehicles found. Try different keywords.</p>';
+      return;
+    }
+
+    searchResults.innerHTML = filtered
+      .map(
+        (car) => `
+          <div class="search-item">
+            <div class="search-item-icon">
+              <i class="${car.icon}"></i>
+            </div>
+            <div class="search-item-content">
+              <div class="search-item-title">
+                ${car.title}
+                <span class="search-item-badge">${car.badge}</span>
+              </div>
+              <div class="search-item-desc">${car.desc}</div>
+            </div>
+          </div>
+        `
+      )
+      .join("");
+  });
+}
+
+// Filter buttons functionality
+document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.addEventListener("click", function() {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    this.classList.add("active");
+  });
+});
+
+// ==================== DROPDOWN FUNCTIONALITY ====================
+if (aboutBtn && dropdownMenu) {
+  aboutBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const isExpanded = aboutBtn.getAttribute("aria-expanded") === "true";
+    aboutBtn.setAttribute("aria-expanded", !isExpanded);
+    dropdownMenu.classList.toggle("show");
+  });
+
+  // Close dropdown when clicking outside
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".dropdown")) {
+      aboutBtn.setAttribute("aria-expanded", "false");
+      dropdownMenu.classList.remove("show");
+    }
+  });
+
+  // Close dropdown when clicking a link
+  document.querySelectorAll(".dropdown-item").forEach((item) => {
+    item.addEventListener("click", () => {
+      aboutBtn.setAttribute("aria-expanded", "false");
+      dropdownMenu.classList.remove("show");
+    });
+  });
+}
+
+// ==================== MOBILE DROPDOWN FUNCTIONALITY ====================
+if (mobileAboutBtn && mobileDropdownMenu) {
+  mobileAboutBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const isExpanded = mobileAboutBtn.getAttribute("aria-expanded") === "true";
+    mobileAboutBtn.setAttribute("aria-expanded", !isExpanded);
+    mobileDropdownMenu.classList.toggle("show");
+  });
+
+  // Close mobile dropdown when clicking outside
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".mobile-dropdown")) {
+      mobileAboutBtn.setAttribute("aria-expanded", "false");
+      mobileDropdownMenu.classList.remove("show");
+    }
+  });
+}
+
+// ==================== RESPONSIVE NAVIGATION ====================
+function setupResponsiveNavigation() {
+  const navLeft = document.querySelector('.nav-left');
+  const navRight = document.querySelector('.nav-right');
+  const navLinksHidden = document.querySelectorAll('.nav-link-hidden');
+  const navLogo = document.querySelector('.nav-logo');
+  const navbarContainer = document.querySelector('.navbar-container');
+  
+  function updateNavbar() {
+    const isMobile = window.innerWidth < 768;
+    const isTablet = window.innerWidth >= 768 && window.innerWidth < 1024;
+    
+    if (isMobile) {
+      // Mobile layout - show hamburger, hide desktop nav
+      if (navLeft) navLeft.style.display = 'none';
+      navLinksHidden.forEach(link => link.style.display = 'none');
+      const dropdown = document.querySelector('.dropdown');
+      if (dropdown) dropdown.style.setProperty('display', 'none', 'important');
+      
+      // Center logo properly on mobile
+      if (navLogo) {
+        navLogo.style.position = 'absolute';
+        navLogo.style.left = '50%';
+        navLogo.style.transform = 'translateX(-50%)';
+        navLogo.style.width = '2.5rem';
+        navLogo.style.height = '2.5rem';
+      }
+      
+      // Adjust right nav for mobile (only search button)
+      if (navRight) navRight.style.gap = '0.75rem';
+      if (navbarContainer) navbarContainer.style.padding = '0 1rem';
+      
+    } else if (isTablet) {
+      // Tablet layout - hide hamburger, show desktop nav
+      if (hamburgerMenu) hamburgerMenu.style.display = 'none';
+      if (navLeft) {
+        navLeft.style.display = 'flex';
+        navLeft.style.gap = '1rem';
+      }
+      navLinksHidden.forEach(link => link.style.display = 'block');
+      const dropdown = document.querySelector('.dropdown');
+      if (dropdown) dropdown.style.removeProperty('display');
+      
+      // Center logo
+      if (navLogo) {
+        navLogo.style.position = 'absolute';
+        navLogo.style.left = '50%';
+        navLogo.style.transform = 'translateX(-50%)';
+        navLogo.style.width = '3rem';
+        navLogo.style.height = '3rem';
+      }
+      
+      if (navRight) navRight.style.gap = '1.5rem';
+      if (navbarContainer) navbarContainer.style.padding = '0 1.5rem';
+      
+    } else {
+      // Desktop layout
+      if (hamburgerMenu) hamburgerMenu.style.display = 'none';
+      if (navLeft) {
+        navLeft.style.display = 'flex';
+        navLeft.style.gap = '2rem';
+      }
+      navLinksHidden.forEach(link => link.style.display = 'block');
+      const dropdown = document.querySelector('.dropdown');
+      if (dropdown) dropdown.style.removeProperty('display');
+      
+      // Center logo
+      if (navLogo) {
+        navLogo.style.position = 'absolute';
+        navLogo.style.left = '50%';
+        navLogo.style.transform = 'translateX(-50%)';
+        navLogo.style.width = '4rem';
+        navLogo.style.height = '4rem';
+      }
+      
+      if (navRight) navRight.style.gap = '2rem';
+      if (navbarContainer) navbarContainer.style.padding = '0 2rem';
+    }
+  }
+  
+  // Initial setup
+  updateNavbar();
+  
+  // Update on resize
+  window.addEventListener('resize', updateNavbar);
+}
+
+// ==================== PAGINATION FUNCTIONALITY ====================
+function setupPagination() {
+  const paginationBtns = document.querySelectorAll('.pagination-btn');
+  const prevBtn = document.getElementById('prev-btn');
+  const nextBtn = document.getElementById('next-btn');
+  const lastBtn = document.getElementById('last-btn');
+  
+  if (paginationBtns.length === 0) return;
+  
+  paginationBtns.forEach(btn => {
+    if (btn.dataset.page) {
+      btn.addEventListener('click', () => {
+        // Remove active class from all buttons
+        paginationBtns.forEach(b => b.classList.remove('active'));
+        // Add active class to clicked button
+        btn.classList.add('active');
+        // Here you would typically load the page content
+        console.log(`Loading page ${btn.dataset.page}`);
+      });
+    }
+  });
+  
+  if (prevBtn) {
+    prevBtn.addEventListener('click', () => {
+      console.log('Previous page clicked');
+    });
+  }
+  
+  if (nextBtn) {
+    nextBtn.addEventListener('click', () => {
+      console.log('Next page clicked');
+    });
+  }
+  
+  if (lastBtn) {
+    lastBtn.addEventListener('click', () => {
+      console.log('Last page clicked');
+    });
+  }
+}
+
+// ==================== EVENT LISTENERS ====================
+// Mobile menu toggle
+if (hamburgerMenu && mobileMenu && mobileMenuClose && mobileMenuOverlay) {
+  hamburgerMenu.addEventListener("click", toggleMobileMenu);
+  mobileMenuClose.addEventListener("click", closeMobileMenu);
+  mobileMenuOverlay.addEventListener("click", closeMobileMenu);
+
+  // Close mobile menu when clicking a link
+  document.querySelectorAll(".mobile-menu-link, .mobile-dropdown-item").forEach((link) => {
+    link.addEventListener("click", () => {
+      closeMobileMenu();
+    });
+  });
+}
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+  anchor.addEventListener("click", function (e) {
+    const href = this.getAttribute("href");
+    if (href !== "#") {
+      e.preventDefault();
+      closeMobileMenu(); // Close mobile menu if open
+      const target = document.querySelector(href);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  });
+});
+
+// ==================== INITIALIZATION ====================
+document.addEventListener("DOMContentLoaded", () => {
+  // Initialize news events carousel
+  renderNewsEvents();
+  
+  // Setup responsive navigation
+  setupResponsiveNavigation();
+  
+  // Setup pagination
+  setupPagination();
+  
+  // Close mobile menu with Escape key
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && mobileMenu && mobileMenu.classList.contains("active")) {
+      closeMobileMenu();
+    }
+  });
+  
+  console.log("X Motors News & Events page initialized");
+});
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X MOTORS - Home</title>
+    
+    <!-- jQuery (Load FIRST - required for Slick Slider) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Slick Slider CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"/>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+     <!-- Header with Black Bar -->
+   <header>
+        <nav>
+            <!-- Mobile Hamburger Menu -->
+            <button class="hamburger-menu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-left">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="current-stock.html">CURRENT STOCK</a></li>
+               
+                 <li class="dropdown">
+                    <a href="sell-car.html" class="dropdown-toggle">
+                        SELL YOUR CAR <i class="fas fa-chevron-down" style="font-size: 8px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Car-Review.html">CAR REVIEW</a></li>
+                        <li><a href="Trade-Ins.html">TRADE INS</a></li>
+                        <li><a href="Finance.html">FINANCE</a></li>
+                    </ul>
+                </li>
+            </ul>
+            
+            <img src="assets/img/header-logo.png" alt="X MOTORS Logo" class="logo-nav">
+            
+            <ul class="nav-right">
+                <li><a href="vehicle-detail.html">VEHICLE DETAIL</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        ABOUT US <i class="fas fa-chevron-down" style="font-size: 8px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="news-and-events.html">NEWS AND EVENTS</a></li>
+                        <li><a href="meet-the-team.html">OUR TEAM</a></li>
+                        <li><a href="why-choose.html">WHY CHOOSE</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact-us.html">CONTACT US</a></li>
+                <li><a href="#" class="search-icon"><i class="fas fa-search"></i></a></li>
+            </ul>
+            
+            <!-- Mobile Search Icon -->
+            <button class="mobile-search-icon" aria-label="Search">
+                <i class="fas fa-search"></i>
+            </button>
+        </nav>
+        
+        <!-- Mobile Sidebar Menu -->
+        <div class="sidebar-menu">
+            <div class="sidebar-header">
+                <img src="assets/img/header-logo.png" alt="X MOTORS Logo" class="sidebar-logo">
+                <button class="close-sidebar" aria-label="Close Menu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="current-stock.html">CURRENT STOCK</a></li>
+                  <li class="sidebar-dropdown">
+                    <a href="#" class="sidebar-dropdown-toggle">
+                        SELL YOUR CAR <i class="fas fa-chevron-down sidebar-chevron"></i>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="Car-Review.html">CAR REVIEW</a></li>
+                        <li><a href="Trade-Ins.html">TRADE INS</a></li>
+                        <li><a href="Finance.html">FINANCE</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="#">MEDIA</a></li>
+             
+                <li class="sidebar-dropdown">
+                    <a href="#" class="sidebar-dropdown-toggle">
+                        ABOUT US <i class="fas fa-chevron-down sidebar-chevron"></i>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="news-and-events.html">NEWS AND EVENTS</a></li>
+                        <li><a href="meet-the-team.html">OUR TEAM</a></li>
+                        <li><a href="why-choose.html">WHY CHOOSE</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact-us.html">CONTACT US</a></li>
+            </ul>
+        </div>
+        
+        <!-- Sidebar Overlay -->
+        <div class="sidebar-overlay"></div>
+    </header>
+    
+    <!-- Search Popup -->
+    <div class="search-popup">
+        <div class="search-popup-content">
+            <button class="close-search" aria-label="Close Search">
+                <i class="fas fa-times"></i>
+            </button>
+            <form class="search-form">
+                <input type="text" placeholder="Search for vehicles, models, brands..." class="search-input">
+                <button type="submit" class="search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    <!-- Search Popup End -->
+
+<!-- Header End -->
+
+    <!-- Hero Section -->
+    <section class="sell-your-car-hero">
+        <div class="sell-your-car-hero-content">
+            <h1>SELL YOUR CAR</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec eu nunc vel risus blandit molestie. Donec at risus dui. Phasellus luctus nisl non tincidunt tincidunt. Vestibulum eget mi lacus.</p>
+        </div>
+    </section>
+
+    <!-- Main Form Container -->
+    <div class="sell-your-car-container">
+        <form class="sell-your-car-form">
+            <!-- Contact Information Section -->
+            <div class="sell-your-car-form-section">
+                <div class="sell-your-car-form-row">
+                    <div class="sell-your-car-form-group">
+                        <label for="sell-your-car-fullName" class="sell-your-car-label sell-your-car-required">Full Name</label>
+                        <input type="text" id="sell-your-car-fullName" name="sell-your-car-fullName" class="sell-your-car-input-text" placeholder="">
+                    </div>
+                    <div class="sell-your-car-form-group">
+                        <label for="sell-your-car-mobileNo" class="sell-your-car-label sell-your-car-required">Mobile No.</label>
+                        <input type="text" id="sell-your-car-mobileNo" name="sell-your-car-mobileNo" class="sell-your-car-input-text" placeholder="">
+                    </div>
+                </div>
+
+                <div class="sell-your-car-form-row">
+                    <div class="sell-your-car-form-group">
+                        <label for="sell-your-car-email" class="sell-your-car-label sell-your-car-required">Email</label>
+                        <input type="email" id="sell-your-car-email" name="sell-your-car-email" class="sell-your-car-input-email" placeholder="">
+                    </div>
+                    <div class="sell-your-car-form-group">
+                        <label for="sell-your-car-address" class="sell-your-car-label sell-your-car-required">Address</label>
+                        <input type="text" id="sell-your-car-address" name="sell-your-car-address" class="sell-your-car-input-text" placeholder="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Your Car Information Section -->
+            <div class="sell-your-car-form-section">
+                <h2 class="sell-your-car-section-title">Your Car Information</h2>
+
+                <div class="sell-your-car-form-group" style="margin-bottom: 24px;">
+                    <label class="sell-your-car-label sell-your-car-required">Inquiry Type</label>
+                    <div class="sell-your-car-radio-group">
+                        <div class="sell-your-car-radio-item">
+                            <input type="radio" id="sell-your-car-sellCar" name="sell-your-car-inquiryType" value="sell" class="sell-your-car-input-radio" checked>
+                            <label for="sell-your-car-sellCar">Sell Car</label>
+                        </div>
+                        <div class="sell-your-car-radio-item">
+                            <input type="radio" id="sell-your-car-exchangeCar" name="sell-your-car-inquiryType" value="exchange" class="sell-your-car-input-radio">
+                            <label for="sell-your-car-exchangeCar">Exchange Car</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sell-your-car-form-row">
+                    <div class="sell-your-car-form-group">
+                        <label for="sell-your-car-vehicleMake" class="sell-your-car-label sell-your-car-required">Vehicle Make</label>
+                        <input type="text" id="sell-your-car-vehicleMake" name="sell-your-car-vehicleMake" class="sell-your-car-input-text" placeholder="">
+                    </div>
+                    <div class="sell-your-car-form-group">
+                        <label for="sell-your-car-vehicleModel" class="sell-your-car-label sell-your-car-required">Vehicle Model</label>
+                        <input type="text" id="sell-your-car-vehicleModel" name="sell-your-car-vehicleModel" class="sell-your-car-input-text" placeholder="">
+                    </div>
+                </div>
+
+                <div class="sell-your-car-form-row">
+                    <div class="sell-your-car-form-group">
+                        <label for="sell-your-car-year" class="sell-your-car-label sell-your-car-required">Year</label>
+                        <input type="text" id="sell-your-car-year" name="sell-your-car-year" class="sell-your-car-input-text" placeholder="">
+                    </div>
+                    <div class="sell-your-car-form-group">
+                        <label for="sell-your-car-vehicleRegNo" class="sell-your-car-label sell-your-car-required">Vehicle Reg No.</label>
+                        <input type="text" id="sell-your-car-vehicleRegNo" name="sell-your-car-vehicleRegNo" class="sell-your-car-input-text" placeholder="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Information Section -->
+            <div class="sell-your-car-form-section">
+                <div class="sell-your-car-form-group">
+                    <label for="sell-your-car-otherInfo" class="sell-your-car-label">Other Information</label>
+                    <textarea id="sell-your-car-otherInfo" name="sell-your-car-otherInfo" class="sell-your-car-textarea" placeholder=""></textarea>
+                </div>
+            </div>
+
+            <!-- File Upload Section -->
+            <div class="sell-your-car-form-section">
+                <div class="sell-your-car-form-group">
+                    <label class="sell-your-car-label sell-your-car-required">Upload Vehicle Images</label>
+                    <div class="sell-your-car-file-upload-area" onclick="document.getElementById('sell-your-car-fileInput').click()">
+                        <div class="sell-your-car-upload-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                        <div class="sell-your-car-upload-text">
+                            Drag and Drop (or) <span class="sell-your-car-upload-button">Choose Files</span>
+                        </div>
+                        <input type="file" id="sell-your-car-fileInput" name="sell-your-car-vehicleImages" multiple accept="image/*">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="sell-your-car-button-group">
+                <button type="submit" class="sell-your-car-button sell-your-car-btn-submit">Submit</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Testimonials Section -->
+    <div class="sell-your-car-testimonials">
+        <div class="sell-your-car-testimonials-grid">
+            <!-- Card 1 -->
+            <div class="sell-your-car-testimonial-card">
+                <div class="sell-your-car-quotation-mark">"</div>
+                <p class="sell-your-car-quote-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                <p class="sell-your-car-author-name">Lorem Ipsum</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="sell-your-car-testimonial-card">
+                <div class="sell-your-car-quotation-mark">"</div>
+                <p class="sell-your-car-quote-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                <p class="sell-your-car-author-name">Lorem Ipsum</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="sell-your-car-testimonial-card">
+                <div class="sell-your-car-quotation-mark">"</div>
+                <p class="sell-your-car-quote-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                <p class="sell-your-car-author-name">Lorem Ipsum</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="sell-your-car-testimonial-card">
+                <div class="sell-your-car-quotation-mark">"</div>
+                <p class="sell-your-car-quote-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+                <p class="sell-your-car-author-name">Lorem Ipsum</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Purchase Options Section -->
+    <div class="sell-your-car-purchase-options">
+        <div class="sell-your-car-purchase-options-grid">
+            <div class="sell-your-car-option-card sell-your-car-option-primary">
+                <h3>Outright<br>Purchase</h3>
+                <a href="#" class="sell-your-car-learn-more">Learn More</a>
+            </div>
+            <div class="sell-your-car-option-card sell-your-car-option-secondary">
+                <h3>Sale or<br>Return</h3>
+                <a href="#" class="sell-your-car-learn-more">Learn More</a>
+            </div>
+            <div class="sell-your-car-option-card sell-your-car-option-secondary">
+                <h3>Part<br>Exchange</h3>
+                <a href="#" class="sell-your-car-learn-more">Learn More</a>
+            </div>
+            <div class="sell-your-car-option-card sell-your-car-option-secondary">
+                <h3>Forward<br>Order</h3>
+                <a href="#" class="sell-your-car-learn-more">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sell by Manufacturer Section -->
+    <div class="sell-your-car-manufacturer-section">
+
+        <div class="sell-by-manufacturer">
+        <h2 class="sell-your-car-section-title">Sell by Manufacturer</h2>
+        <div class="sell-your-car-carousel-wrapper">
+            <div class="sell-your-car-carousel-container" id="sell-your-car-carouselContainer">
+                <!-- Slide 1 -->
+                <div class="sell-your-car-carousel-slide" style="background-image: url('assets/img/meet-the-team.jpg');">
+                    <div class="sell-your-car-slide-content">
+                        <h3>Sell Your<br>Aston Martin</h3>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="sell-your-car-carousel-slide" style="background-image: url('assets/img/meet-the-team.jpg');">
+                    <div class="sell-your-car-slide-content">
+                        <h3>Sell Your<br>Porsche</h3>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="sell-your-car-carousel-slide" style="background-image: url('assets/img/meet-the-team.jpg');">
+                    <div class="sell-your-car-slide-content">
+                        <h3>Sell Your<br>Ferrari</h3>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="sell-your-car-carousel-slide" style="background-image: url('assets/img/meet-the-team.jpg');">
+                    <div class="sell-your-car-slide-content">
+                        <h3>Sell Your<br>Lamborghini</h3>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button class="sell-your-car-carousel-nav sell-your-car-carousel-prev" id="sell-your-car-prevBtn">&lt;</button>
+            <button class="sell-your-car-carousel-nav sell-your-car-carousel-next" id="sell-your-car-nextBtn">&gt;</button>
+        </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <img src="assets/img/white-logo.png" alt="X MOTORS Logo" class="footer-logo">
+        <div class="footer-nav">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT US</a>
+            <a href="#">SERVICES</a>
+            <a href="#">GALLERY</a>
+            <a href="#">HOW IT WORKS</a>
+        </div>
+        <p class="footer-tagline">In A Free Hour, When Our Power Of Choice Is Untrammelled And When Nothing Prevents Our Being Able To Do What We Like Best, Every Pleasure Is To Be Welcomed And Every Pain Avoided.</p>
+        
+        <div class="newsletter-box">
+            <div>
+                <h3>SIGN UP TO OUR<br>MAILING LIST</h3>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="your email here" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <div class="copyright">
+            &copy; Copyright 2024 - 2025 &nbsp; | &nbsp; X Motors All Rights Reserved
+        </div>
+    </footer>
+
+    <!-- Slick Slider JS -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/script.js"></script>
+
+    <script>
+        // DOM Elements with sell-your-car prefix
+const sellYourCarSearchBtn = document.getElementById("sell-your-car-searchBtn");
+const sellYourCarSearchModal = document.getElementById("sell-your-car-searchModal");
+const sellYourCarCloseSearchBtn = document.getElementById("sell-your-car-closeSearchBtn");
+const sellYourCarSearchInput = document.getElementById("sell-your-car-searchInput");
+const sellYourCarSearchResults = document.getElementById("sell-your-car-searchResults");
+const sellYourCarAboutBtn = document.getElementById("sell-your-car-aboutBtn");
+const sellYourCarDropdownMenu = document.getElementById("sell-your-car-dropdownMenu");
+
+// Mobile Menu Elements
+const sellYourCarHamburgerMenu = document.getElementById("sell-your-car-hamburgerMenu");
+const sellYourCarMobileMenu = document.getElementById("sell-your-car-mobileMenu");
+const sellYourCarMobileMenuOverlay = document.getElementById("sell-your-car-mobileMenuOverlay");
+const sellYourCarMobileMenuClose = document.getElementById("sell-your-car-mobileMenuClose");
+const sellYourCarMobileAboutBtn = document.getElementById("sell-your-car-mobileAboutBtn");
+const sellYourCarMobileDropdownMenu = document.getElementById("sell-your-car-mobileDropdownMenu");
+
+// Carousel Elements
+const sellYourCarCarouselContainer = document.getElementById("sell-your-car-carouselContainer");
+const sellYourCarPrevBtn = document.getElementById("sell-your-car-prevBtn");
+const sellYourCarNextBtn = document.getElementById("sell-your-car-nextBtn");
+
+// ==================== CAROUSEL FUNCTIONALITY ====================
+let sellYourCarCurrentSlide = 0;
+let sellYourCarSlides = [];
+
+function sellYourCarInitializeCarousel() {
+    sellYourCarSlides = document.querySelectorAll('.sell-your-car-carousel-slide');
+    if (sellYourCarSlides.length === 0) return;
+    
+    sellYourCarUpdateCarousel();
+    
+    // Add event listeners for navigation
+    if (sellYourCarPrevBtn) {
+        sellYourCarPrevBtn.addEventListener('click', sellYourCarPrevSlide);
+    }
+    
+    if (sellYourCarNextBtn) {
+        sellYourCarNextBtn.addEventListener('click', sellYourCarNextSlide);
+    }
+    
+    // Update carousel on window resize
+    window.addEventListener('resize', sellYourCarUpdateCarousel);
+}
+
+function sellYourCarGetSlidesPerView() {
+    if (window.innerWidth <= 768) return 1;
+    if (window.innerWidth <= 1200) return 2;
+    return 3;
+}
+
+function sellYourCarUpdateCarousel() {
+    if (sellYourCarSlides.length === 0) return;
+    
+    const slidesPerView = sellYourCarGetSlidesPerView();
+    const translateValue = -sellYourCarCurrentSlide * (100 / slidesPerView);
+    
+    if (sellYourCarCarouselContainer) {
+        sellYourCarCarouselContainer.style.transform = `translateX(${translateValue}%)`;
+    }
+}
+
+function sellYourCarPrevSlide() {
+    const slidesPerView = sellYourCarGetSlidesPerView();
+    sellYourCarCurrentSlide = Math.max(0, sellYourCarCurrentSlide - 1);
+    sellYourCarUpdateCarousel();
+}
+
+function sellYourCarNextSlide() {
+    const slidesPerView = sellYourCarGetSlidesPerView();
+    const maxSlide = sellYourCarSlides.length - slidesPerView;
+    sellYourCarCurrentSlide = Math.min(maxSlide, sellYourCarCurrentSlide + 1);
+    sellYourCarUpdateCarousel();
+}
+
+// ==================== MOBILE MENU FUNCTIONALITY ====================
+function sellYourCarToggleMobileMenu() {
+    if (!sellYourCarHamburgerMenu || !sellYourCarMobileMenu || !sellYourCarMobileMenuOverlay) return;
+    
+    sellYourCarHamburgerMenu.classList.toggle("sell-your-car-active");
+    sellYourCarMobileMenu.classList.toggle("sell-your-car-active");
+    sellYourCarMobileMenuOverlay.classList.toggle("sell-your-car-active");
+    
+    // Prevent body scroll when menu is open
+    document.body.style.overflow = sellYourCarMobileMenu.classList.contains("sell-your-car-active") ? "hidden" : "";
+    
+    // Update aria-expanded attribute
+    const isExpanded = sellYourCarHamburgerMenu.getAttribute("aria-expanded") === "true";
+    sellYourCarHamburgerMenu.setAttribute("aria-expanded", !isExpanded);
+}
+
+function sellYourCarCloseMobileMenu() {
+    if (!sellYourCarHamburgerMenu || !sellYourCarMobileMenu || !sellYourCarMobileMenuOverlay) return;
+    
+    sellYourCarHamburgerMenu.classList.remove("sell-your-car-active");
+    sellYourCarMobileMenu.classList.remove("sell-your-car-active");
+    sellYourCarMobileMenuOverlay.classList.remove("sell-your-car-active");
+    document.body.style.overflow = "";
+    sellYourCarHamburgerMenu.setAttribute("aria-expanded", "false");
+    
+    // Close mobile dropdown if open
+    if (sellYourCarMobileAboutBtn && sellYourCarMobileDropdownMenu) {
+        sellYourCarMobileAboutBtn.setAttribute("aria-expanded", "false");
+        sellYourCarMobileDropdownMenu.classList.remove("sell-your-car-show");
+    }
+}
+
+// ==================== SEARCH MODAL FUNCTIONALITY ====================
+function sellYourCarOpenSearchModal() {
+    if (!sellYourCarSearchModal) return;
+    sellYourCarSearchModal.classList.add("sell-your-car-show");
+    if (sellYourCarSearchInput) sellYourCarSearchInput.focus();
+}
+
+function sellYourCarCloseSearchModal() {
+    if (!sellYourCarSearchModal) return;
+    sellYourCarSearchModal.classList.remove("sell-your-car-show");
+    if (sellYourCarSearchInput) sellYourCarSearchInput.value = "";
+    if (sellYourCarSearchResults) {
+        sellYourCarSearchResults.innerHTML = '<p class="sell-your-car-search-hint"><i class="fas fa-search"></i> Enter search terms to find vehicles</p>';
+    }
+}
+
+// ==================== DROPDOWN FUNCTIONALITY ====================
+function sellYourCarToggleDropdown() {
+    if (!sellYourCarAboutBtn || !sellYourCarDropdownMenu) return;
+    
+    const isExpanded = sellYourCarAboutBtn.getAttribute("aria-expanded") === "true";
+    sellYourCarAboutBtn.setAttribute("aria-expanded", !isExpanded);
+    sellYourCarDropdownMenu.classList.toggle("sell-your-car-show");
+}
+
+function sellYourCarToggleMobileDropdown() {
+    if (!sellYourCarMobileAboutBtn || !sellYourCarMobileDropdownMenu) return;
+    
+    const isExpanded = sellYourCarMobileAboutBtn.getAttribute("aria-expanded") === "true";
+    sellYourCarMobileAboutBtn.setAttribute("aria-expanded", !isExpanded);
+    sellYourCarMobileDropdownMenu.classList.toggle("sell-your-car-show");
+}
+
+// ==================== RESPONSIVE NAVIGATION ====================
+function sellYourCarSetupResponsiveNavigation() {
+    const navLeft = document.querySelector('.sell-your-car-nav-left');
+    const navLinksHidden = document.querySelectorAll('.sell-your-car-nav-link-hidden');
+    const navLogo = document.querySelector('.sell-your-car-nav-logo');
+    const navbarContainer = document.querySelector('.sell-your-car-navbar-container');
+    const dropdown = document.querySelector('.sell-your-car-dropdown');
+    
+    function updateNavbar() {
+        const isMobile = window.innerWidth < 768;
+        const isTablet = window.innerWidth >= 768 && window.innerWidth < 1024;
+        
+        if (isMobile) {
+            // Mobile layout
+            if (navLeft) navLeft.style.display = 'none';
+            navLinksHidden.forEach(link => link.style.display = 'none');
+            if (dropdown) dropdown.style.setProperty('display', 'none', 'important');
+            
+            if (navLogo) {
+                navLogo.style.width = '2.5rem';
+                navLogo.style.height = '2.5rem';
+            }
+            
+        } else if (isTablet) {
+            // Tablet layout
+            if (sellYourCarHamburgerMenu) sellYourCarHamburgerMenu.style.display = 'none';
+            if (navLeft) {
+                navLeft.style.display = 'flex';
+                navLeft.style.gap = '1rem';
+            }
+            navLinksHidden.forEach(link => link.style.display = 'block');
+            if (dropdown) dropdown.style.removeProperty('display');
+            
+            if (navLogo) {
+                navLogo.style.width = '3rem';
+                navLogo.style.height = '3rem';
+            }
+            
+        } else {
+            // Desktop layout
+            if (sellYourCarHamburgerMenu) sellYourCarHamburgerMenu.style.display = 'none';
+            if (navLeft) {
+                navLeft.style.display = 'flex';
+                navLeft.style.gap = '2rem';
+            }
+            navLinksHidden.forEach(link => link.style.display = 'block');
+            if (dropdown) dropdown.style.removeProperty('display');
+            
+            if (navLogo) {
+                navLogo.style.width = '4rem';
+                navLogo.style.height = '4rem';
+            }
+        }
+    }
+    
+    // Initial setup
+    updateNavbar();
+    
+    // Update on resize
+    window.addEventListener('resize', updateNavbar);
+}
+
+// ==================== FORM VALIDATION ====================
+function sellYourCarSetupFormValidation() {
+    const form = document.querySelector('.sell-your-car-form');
+    if (!form) return;
+    
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Get all required fields
+        const requiredFields = form.querySelectorAll('.sell-your-car-required');
+        let isValid = true;
+        
+        requiredFields.forEach(field => {
+            const input = field.closest('.sell-your-car-form-group').querySelector('input, textarea, select');
+            if (input && !input.value.trim()) {
+                isValid = false;
+                input.style.borderColor = '#d32f2f';
+            } else if (input) {
+                input.style.borderColor = '#cccccc';
+            }
+        });
+        
+        // Validate email
+        const emailInput = document.getElementById('sell-your-car-email');
+        if (emailInput && emailInput.value) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(emailInput.value)) {
+                isValid = false;
+                emailInput.style.borderColor = '#d32f2f';
+            }
+        }
+        
+        if (isValid) {
+            // Form is valid - you can submit it here
+            alert('Form submitted successfully!');
+            form.reset();
+        } else {
+            alert('Please fill in all required fields correctly.');
+        }
+    });
+}
+
+// ==================== SEARCH FUNCTIONALITY ====================
+function sellYourCarSetupSearch() {
+    if (!sellYourCarSearchInput || !sellYourCarSearchResults) return;
+    
+    sellYourCarSearchInput.addEventListener("input", (e) => {
+        const query = e.target.value.toLowerCase().trim();
+
+        if (!query) {
+            sellYourCarSearchResults.innerHTML = '<p class="sell-your-car-search-hint"><i class="fas fa-search"></i> Enter search terms to find vehicles</p>';
+            return;
+        }
+
+        // Mock search results
+        const mockCars = [
+            { id: 1, title: "Ferrari F8 Tributo", badge: "Limited", desc: "V12 Engine, 710 HP, Limited Edition", icon: "fas fa-bolt", type: "Sports" },
+            { id: 2, title: "Lamborghini Huracán", badge: "New", desc: "Twin-turbo V10, 640 HP, Luxury Sports Car", icon: "fas fa-car", type: "Sports" },
+            { id: 3, title: "Porsche 911 Turbo S", badge: "Premium", desc: "3.8L Twin-turbo, 650 HP, German Engineering", icon: "fas fa-cogs", type: "Luxury" },
+            { id: 4, title: "McLaren 720S", badge: "Limited", desc: "Twin-turbo V8, 710 HP, British Supercar", icon: "fas fa-star", type: "Sports" }
+        ];
+
+        const filtered = mockCars.filter(
+            (car) => car.title.toLowerCase().includes(query) || 
+                    car.desc.toLowerCase().includes(query) ||
+                    car.type.toLowerCase().includes(query)
+        );
+
+        if (filtered.length === 0) {
+            sellYourCarSearchResults.innerHTML = '<p class="sell-your-car-search-hint"><i class="fas fa-times-circle"></i> No vehicles found. Try different keywords.</p>';
+            return;
+        }
+
+        sellYourCarSearchResults.innerHTML = filtered
+            .map(
+                (car) => `
+                    <div class="sell-your-car-search-item">
+                        <div class="sell-your-car-search-item-icon">
+                            <i class="${car.icon}"></i>
+                        </div>
+                        <div class="sell-your-car-search-item-content">
+                            <div class="sell-your-car-search-item-title">
+                                ${car.title}
+                                <span class="sell-your-car-search-item-badge">${car.badge}</span>
+                            </div>
+                            <div class="sell-your-car-search-item-desc">${car.desc}</div>
+                        </div>
+                    </div>
+                `
+            )
+            .join("");
+    });
+}
+
+// ==================== EVENT LISTENERS SETUP ====================
+function sellYourCarSetupEventListeners() {
+    // Search modal
+    if (sellYourCarSearchBtn) {
+        sellYourCarSearchBtn.addEventListener("click", sellYourCarOpenSearchModal);
+    }
+    
+    if (sellYourCarCloseSearchBtn) {
+        sellYourCarCloseSearchBtn.addEventListener("click", sellYourCarCloseSearchModal);
+    }
+    
+    // Close search modal when clicking outside
+    if (sellYourCarSearchModal) {
+        sellYourCarSearchModal.addEventListener("click", (e) => {
+            if (e.target === sellYourCarSearchModal) {
+                sellYourCarCloseSearchModal();
+            }
+        });
+    }
+    
+    // Close modal with Escape key
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+            if (sellYourCarSearchModal && sellYourCarSearchModal.classList.contains("sell-your-car-show")) {
+                sellYourCarCloseSearchModal();
+            }
+            if (sellYourCarMobileMenu && sellYourCarMobileMenu.classList.contains("sell-your-car-active")) {
+                sellYourCarCloseMobileMenu();
+            }
+        }
+    });
+    
+    // Dropdown functionality
+    if (sellYourCarAboutBtn) {
+        sellYourCarAboutBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            sellYourCarToggleDropdown();
+        });
+    }
+    
+    // Close dropdown when clicking outside
+    document.addEventListener("click", (e) => {
+        if (sellYourCarAboutBtn && sellYourCarDropdownMenu) {
+            if (!e.target.closest(".sell-your-car-dropdown")) {
+                sellYourCarAboutBtn.setAttribute("aria-expanded", "false");
+                sellYourCarDropdownMenu.classList.remove("sell-your-car-show");
+            }
+        }
+        
+        if (sellYourCarMobileAboutBtn && sellYourCarMobileDropdownMenu) {
+            if (!e.target.closest(".sell-your-car-mobile-dropdown")) {
+                sellYourCarMobileAboutBtn.setAttribute("aria-expanded", "false");
+                sellYourCarMobileDropdownMenu.classList.remove("sell-your-car-show");
+            }
+        }
+    });
+    
+    // Mobile menu
+    if (sellYourCarHamburgerMenu) {
+        sellYourCarHamburgerMenu.addEventListener("click", sellYourCarToggleMobileMenu);
+    }
+    
+    if (sellYourCarMobileMenuClose) {
+        sellYourCarMobileMenuClose.addEventListener("click", sellYourCarCloseMobileMenu);
+    }
+    
+    if (sellYourCarMobileMenuOverlay) {
+        sellYourCarMobileMenuOverlay.addEventListener("click", sellYourCarCloseMobileMenu);
+    }
+    
+    // Mobile dropdown
+    if (sellYourCarMobileAboutBtn) {
+        sellYourCarMobileAboutBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            sellYourCarToggleMobileDropdown();
+        });
+    }
+    
+    // Close mobile menu when clicking a link
+    document.querySelectorAll(".sell-your-car-mobile-menu-link, .sell-your-car-mobile-dropdown-item").forEach((link) => {
+        link.addEventListener("click", () => {
+            sellYourCarCloseMobileMenu();
+        });
+    });
+    
+    // Filter buttons
+    document.querySelectorAll(".sell-your-car-filter-btn").forEach(btn => {
+        btn.addEventListener("click", function() {
+            document.querySelectorAll(".sell-your-car-filter-btn").forEach(b => b.classList.remove("sell-your-car-filter-active"));
+            this.classList.add("sell-your-car-filter-active");
+        });
+    });
+    
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+            const href = this.getAttribute("href");
+            if (href !== "#") {
+                e.preventDefault();
+                sellYourCarCloseMobileMenu();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({ behavior: "smooth" });
+                }
+            }
+        });
+    });
+    
+    // File upload click handler
+    const fileUploadArea = document.querySelector('.sell-your-car-file-upload-area');
+    const fileInput = document.getElementById('sell-your-car-fileInput');
+    if (fileUploadArea && fileInput) {
+        fileUploadArea.addEventListener('click', () => {
+            fileInput.click();
+        });
+        
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                fileUploadArea.innerHTML = `
+                    <div class="sell-your-car-upload-icon"><i class="fas fa-check"></i></div>
+                    <div class="sell-your-car-upload-text">
+                        ${e.target.files.length} file(s) selected
+                    </div>
+                `;
+            }
+        });
+    }
+}
+
+// ==================== INITIALIZATION ====================
+document.addEventListener("DOMContentLoaded", () => {
+    console.log("[Sell Your Car] Initializing...");
+    
+    // Initialize carousel
+    sellYourCarInitializeCarousel();
+    
+    // Setup responsive navigation
+    sellYourCarSetupResponsiveNavigation();
+    
+    // Setup event listeners
+    sellYourCarSetupEventListeners();
+    
+    // Setup form validation
+    sellYourCarSetupFormValidation();
+    
+    // Setup search functionality
+    sellYourCarSetupSearch();
+    
+    // Initialize carousel position
+    window.addEventListener('load', () => {
+        sellYourCarUpdateCarousel();
+    });
+    
+    console.log("[Sell Your Car] Initialization complete!");
+});
+    </script>
+
+</body>
+</html>

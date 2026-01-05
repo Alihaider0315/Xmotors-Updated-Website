@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade-Ins</title>
+        <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Assets -->
+    <link rel="stylesheet" href="assets/styles.css">
+  <!-- Slick Slider CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+
+<!-- Header Start -->
+
+    <!-- Header with Black Bar -->
+   <header>
+        <nav>
+            <!-- Mobile Hamburger Menu -->
+            <button class="hamburger-menu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-left">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="current-stock.html">CURRENT STOCK</a></li>
+               
+                 <li class="dropdown">
+                    <a href="sell-car.html" class="dropdown-toggle">
+                        SELL YOUR CAR <i class="fas fa-chevron-down" style="font-size: 8px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Car-Review.html">CAR REVIEW</a></li>
+                        <li><a href="Trade-Ins.html">TRADE INS</a></li>
+                        <li><a href="Finance.html">FINANCE</a></li>
+                    </ul>
+                </li>
+            </ul>
+            
+            <img src="assets/img/header-logo.png" alt="X MOTORS Logo" class="logo-nav">
+            
+            <ul class="nav-right">
+                <li><a href="vehicle-detail.html">VEHICLE DETAIL</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        ABOUT US <i class="fas fa-chevron-down" style="font-size: 8px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="news-and-events.html">NEWS AND EVENTS</a></li>
+                        <li><a href="meet-the-team.html">OUR TEAM</a></li>
+                        <li><a href="why-choose.html">WHY CHOOSE</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact-us.html">CONTACT US</a></li>
+                <li><a href="#" class="search-icon"><i class="fas fa-search"></i></a></li>
+            </ul>
+            
+            <!-- Mobile Search Icon -->
+            <button class="mobile-search-icon" aria-label="Search">
+                <i class="fas fa-search"></i>
+            </button>
+        </nav>
+        
+        <!-- Mobile Sidebar Menu -->
+        <div class="sidebar-menu">
+            <div class="sidebar-header">
+                <img src="assets/img/header-logo.png" alt="X MOTORS Logo" class="sidebar-logo">
+                <button class="close-sidebar" aria-label="Close Menu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="current-stock.html">CURRENT STOCK</a></li>
+                  <li class="sidebar-dropdown">
+                    <a href="#" class="sidebar-dropdown-toggle">
+                        SELL YOUR CAR <i class="fas fa-chevron-down sidebar-chevron"></i>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="Car-Review.html">CAR REVIEW</a></li>
+                        <li><a href="Trade-Ins.html">TRADE INS</a></li>
+                        <li><a href="Finance.html">FINANCE</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="#">MEDIA</a></li>
+             
+                <li class="sidebar-dropdown">
+                    <a href="#" class="sidebar-dropdown-toggle">
+                        ABOUT US <i class="fas fa-chevron-down sidebar-chevron"></i>
+                    </a>
+                    <ul class="sidebar-submenu">
+                        <li><a href="news-and-events.html">NEWS AND EVENTS</a></li>
+                        <li><a href="meet-the-team.html">OUR TEAM</a></li>
+                        <li><a href="why-choose.html">WHY CHOOSE</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact-us.html">CONTACT US</a></li>
+            </ul>
+        </div>
+        
+        <!-- Sidebar Overlay -->
+        <div class="sidebar-overlay"></div>
+    </header>
+    
+    <!-- Search Popup -->
+    <div class="search-popup">
+        <div class="search-popup-content">
+            <button class="close-search" aria-label="Close Search">
+                <i class="fas fa-times"></i>
+            </button>
+            <form class="search-form">
+                <input type="text" placeholder="Search for vehicles, models, brands..." class="search-input">
+                <button type="submit" class="search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    <!-- Search Popup End -->
+
+<!-- Header End -->
+
+
+<!-- main start-->
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="overlay">
+        <h1>TRADE-INS</h1>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+    </div>
+</section>
+
+<!-- CONTENT SECTION -->
+<section class="content">
+    <div class="text">
+        <h2>TITLE</h2>
+        <p>
+            On the other hand, we denounce with righteous indignation
+            and dislike men who are so beguiled and demoralized by the
+            charms of pleasure of the moment.
+        </p>
+        <p>
+            On the other hand, we denounce with righteous indignation
+            and dislike men who are so beguiled and demoralized.
+        </p>
+    </div>
+
+    <div class="image">
+        <img src="assets/img/puscas-adryan.jpg" alt="Car">
+    </div>
+</section>
+
+<!-- Form Start -->
+
+<section class="form-wrapper">
+    <h2>FORM</h2>
+
+    <form id="tradeForm">
+
+        <div class="row">
+            <div class="field">
+                <label>Full Name *</label>
+                <input type="text" required>
+            </div>
+            <div class="field">
+                <label>Mobile No. *</label>
+                <input type="tel" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Email *</label>
+                <input type="email" required>
+            </div>
+            <div class="field">
+                <label>Address *</label>
+                <input type="text" required>
+            </div>
+        </div>
+
+        <h3>Your Car Information</h3>
+
+        <div class="radio-group">
+            <label>Inquiry Type *</label>
+            <div class="radio-checkbox">
+                <label><input type="radio" class="radio-checkbox-1" name="type" checked> Sell Car</label>
+                <label><input type="radio"  class="radio-checkbox-1" name="type"> Exchange Car</label>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Vehicle Make *</label>
+                <input type="text" required>
+            </div>
+            <div class="field">
+                <label>Vehicle Model *</label>
+                <input type="text" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Year *</label>
+                <input type="number" required>
+            </div>
+            <div class="field">
+                <label>Vehicle Reg No. *</label>
+                <input type="text" required>
+            </div>
+        </div>
+
+        <div class="field full">
+            <label>Other Information</label>
+            <textarea></textarea>
+        </div>
+
+       <div class="field full">
+    <label>Upload Vehicle Images *</label>
+
+    <div class="upload-box">
+        <input type="file" multiple>
+
+        <div class="upload-content">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="#000" viewBox="0 0 24 24">
+                <path d="M19.35 10.04A7.49 7.49 0 0 0 5.3 8.6 5.994 5.994 0 0 0 6 20h13a5 5 0 0 0 .35-9.96zM13 12v4h-2v-4H8l4-4 4 4h-3z"/>
+            </svg>
+
+            <p>Drag and Drop or <span>Choose Files</span></p>
+        </div>
+    </div>
+</div>
+
+
+    <button class="From-btn" type="submit">Submit</button>
+
+    </form>
+</section>
+<!-- From End -->
+
+<!-- Testimonials Section -->
+<section>
+      <h2 class="why-choose-media-header">WHAT THE MEDIA SAY</h2>
+</section>
+<section class="why-choose-media-section">
+     <h2 class="why-choose-media-header-1">WHAT THE MEDIA SAY</h2>
+        <div class="why-choose-container">
+         
+
+            <div class="swiper whyChooseSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="why-choose-testimonial-card-media">
+                            <div class="why-choose-testimonial-border"></div>
+                            <div class="why-choose-testimonial-content">
+                                <div class="why-choose-testimonial-header">
+                                    <img src="https://i.pravatar.cc/150?u=jane" class="why-choose-testimonial-image">
+                                    <div class="name-text-group">
+                                        <span class="why-choose-testimonial-name">Jane S</span>
+                                        <p class="why-choose-testimonial-quote">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+                                    </div>
+                                    <span class="why-choose-quote-mark">”</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="why-choose-testimonial-card-media">
+                            <div class="why-choose-testimonial-border grey-border"></div>
+                            <div class="why-choose-testimonial-content">
+                                <div class="why-choose-testimonial-header">
+                                    <img src="https://i.pravatar.cc/150?u=micheal" class="why-choose-testimonial-image">
+                                    <div class="name-text-group">
+                                        <span class="why-choose-testimonial-name">Micheal Jeff</span>
+                                        <p class="why-choose-testimonial-quote">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+                                    </div>
+                                    <span class="why-choose-quote-mark">”</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="why-choose-testimonial-card-media">
+                            <div class="why-choose-testimonial-border"></div>
+                            <div class="why-choose-testimonial-content">
+                                <div class="why-choose-testimonial-header">
+                                    <img src="https://i.pravatar.cc/150?u=sarah" class="why-choose-testimonial-image">
+                                    <div class="name-text-group">
+                                        <span class="why-choose-testimonial-name">Jane S</span>
+                                        <p class="why-choose-testimonial-quote">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+                                    </div>
+                                    <span class="why-choose-quote-mark">”</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="why-choose-testimonial-card-media">
+                            <div class="why-choose-testimonial-border grey-border"></div>
+                            <div class="why-choose-testimonial-content">
+                                <div class="why-choose-testimonial-header">
+                                    <img src="https://i.pravatar.cc/150?u=bob" class="why-choose-testimonial-image">
+                                    <div class="name-text-group">
+                                        <span class="why-choose-testimonial-name">Micheal Jeff</span>
+                                        <p class="why-choose-testimonial-quote">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+                                    </div>
+                                    <span class="why-choose-quote-mark">”</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+<!-- service box card start-->
+<section class="service-section-box"> 
+<h2 class="section-title">MORE SERVICES</h2>
+
+    <div class="services-grid">
+        <div class="service-card" data-full="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Stock">
+            <div class="overlay-text">
+                <h3>CURRENT<br>STOCK</h3>
+                <a href="current-stock.html" class="btn-discover">DISCOVER ></a>
+            </div>
+        </div>
+
+        <div class="service-card" data-full="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab" alt="Sell">
+            <div class="overlay-text">
+                <h3>SELL<br>YOUR CAR</h3>
+                <a href="sell-car.html" class="btn-discover">DISCOVER ></a>
+            </div>
+        </div>
+
+        <div class="service-card" data-full="https://images.unsplash.com/photo-1580519542036-c47de6196ba5">
+            <img src="https://images.unsplash.com/photo-1580519542036-c47de6196ba5" alt="Finance">
+            <div class="overlay-text">
+                <h3>FINANCE</h3>
+                <a href="#" class="btn-discover">DISCOVER ></a>
+            </div>
+        </div>
+
+      
+    </div>
+
+    <!-- <div id="modalOverlay">
+        <span class="close-modal">&times;</span>
+        <img src="" class="modal-img">
+    </div> -->
+</section>
+<!-- service box card end -->
+
+<!-- main end -->
+
+<!-- Footer Start -->
+ <footer>
+        <img src="assets/img/white-logo.png" alt="X MOTORS Logo" class="footer-logo">
+        <div class="footer-nav">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT US</a>
+            <a href="#">SERVICES</a>
+            <a href="#">GALLERY</a>
+            <a href="#">HOW IT WORKS</a>
+        </div>
+        <p class="footer-tagline">In A Free Hour, When Our Power Of Choice Is Untrammelled And When Nothing Prevents Our Being Able To Do What We Like Best, Every Pleasure Is To Be Welcomed And Every Pain Avoided.</p>
+        
+        <div class="newsletter-box">
+            <div>
+                <h3>SIGN UP TO OUR<br>MAILING LIST</h3>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="your email here" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <div class="copyright">
+            &copy; Copyright 2024 - 2025 &nbsp; | &nbsp; X Motors All Rights Reserved
+        </div>
+    </footer>
+<!-- Footer End -->
+ 
+ <!-- jQuery (Load FIRST - required for Slick Slider) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+    <script src="assets/script.js"></script>
+</body>
+</html>
